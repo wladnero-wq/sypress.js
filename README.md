@@ -54,4 +54,4 @@ npx cypress run --spec cypress/e2e/lesson_locators.cy.js --browser chrome
 
 ## Автор
 
-Логинов Влад (https://t.me/@Jeriiho))
+Логинов Влад (https://t.me/@Jeriiho)
